@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+    button {
+        @apply w-[335px] h-[46px] mx-[20px] rounded-[6px] bg-origin-padding bg-no-repeat opacity-100  transition-opacity duration-300 ease-out ;
+    }
+}
+
+@layer components {
+    .font-Rubik {
+        font-family: 'Rubik', sans-serif;
+    }
+}
+
+@layer utility {
+    .layout {
+        @apply top-0 left-0 w-[375px] h-[812px] bg-[#F7F8F9] bg-origin-padding bg-no-repeat opacity-100;
+    }
+    .logo{
+        background-image: url('assets/ellipse.png');
+    }
+    .font-rubik-medium {
+        font-family: 'Rubik', sans-serif;
+        font-style: normal;
+        letter-spacing: 0;
+        font-weight: 500;
+    }
+    .font-rubik-normal {
+        font-family: 'Rubik', sans-serif;
+        font-style: normal;
+        letter-spacing: 0;
+        font-weight: normal;
+    }
+}
